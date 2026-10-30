@@ -1,4 +1,4 @@
-[]()---
+---
 tags: type/moc
 creation-date: Thursday 27th April 2023
 title: Coursera Google Data Analytics MOC
