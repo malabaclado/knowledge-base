@@ -34,4 +34,4 @@ aliases: Coursera Google Data Analytics
 - Google Data Analytics Capstone: Complete a Case Study
 - [[Creating a case study roadmap]]
 # Flashcard Notes
-- [[Google Data Analytics 1 Flashcards]]
+- [[Google Data Analytics 1 Flashcards]][]()
