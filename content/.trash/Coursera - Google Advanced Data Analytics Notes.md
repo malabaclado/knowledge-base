@@ -277,7 +277,7 @@ A **random experiment** is a process whose outcome cannot be predicted with cert
 
   $$\text{Posterior} = \frac{\text{Likelihood} \times \text{Prior}}{\text{Evidence}}$$
 
-  ![[_drafts/__drafts/_attachments/image_1698933645706_0.png|738]]
+  ![[attachments/image_1698933645706_0.png|738]]
 
 ---
 
@@ -321,7 +321,7 @@ A continuous probability distribution that is symmetric about the mean and bell-
 - **Population**: Includes every possible element that you are interested in measuring, or the entire dataset that you want to draw conclusions about.
 - **Sample**: A subset of a population.
 
-![[_drafts/_attachments/image_1699165404540_0.png]]
+![[attachments/image_1699165404540_0.png]]
 
 Sampling is the process of selecting a subset of data from a population.
 
@@ -655,7 +655,7 @@ What you'll learn:
 - **Data Quality is Crucial**: A small amount of diverse, representative data is often more valuable than large amounts of biased data.
 - Knowing whether your features are **continuous or fixed/categorical** is essential to choosing the correct model architecture and evaluation metric:
 
-![[_drafts/_attachments/image_1720276092623_0.png]]
+![[attachments/image_1720276092623_0.png]]
 
 #### Recommendation Systems
 Recommendation systems are typically unsupervised ML algorithms:
@@ -669,7 +669,7 @@ Recommendation algorithms face challenges like **popularity bias**, where popula
 - Facial recognition models trained on non-diverse datasets perform poorly on underrepresented demographics.
 - Recognize and mitigate bias to avoid adverse downstream impact.
 
-![[_drafts/_attachments/image_1720277950338_0.png|800]]
+![[attachments/image_1720277950338_0.png|800]]
 
 #### Programming & Professional Resources
 - **Technical problem solving**:
@@ -691,7 +691,7 @@ Recommendation algorithms face challenges like **popularity bias**, where popula
 ### Module 2: Workflow for Building Complex Models
 
 #### The PACE Workflow in Machine Learning
-![[_drafts/_attachments/image_1722150466224_0.png|419]]
+![[attachments/image_1722150466224_0.png|419]]
 
 ##### 1. Plan
 The Plan stage is where you first **start thinking about what the problem actually is, and what needs to be done to find a solution.**
@@ -770,14 +770,14 @@ A **class imbalance** occurs when a dataset's target variable contains significa
   - `min_samples`: The number of samples within the $\epsilon$-neighborhood required for a point to be classified as a core point.
 
 #### Other Clustering Algorithms
-![[assets/image_1724067988320_0.png]]
+![[attachments/image_1724067988320_0.png]]
 
 #### Metrics for Unsupervised Models
 
 ##### 1. Inertia
 Measures the sum of squared distances between points and their closest centroid:
 
-![[_drafts/_attachments/image_1724068090290_0.png]]
+![[attachments/image_1724068090290_0.png]]
 
 - Lower inertia indicates tighter clusters.
 - Use the **Elbow Method** to select optimal $k$ by finding the point of sharpest decline.
@@ -785,7 +785,7 @@ Measures the sum of squared distances between points and their closest centroid:
 ##### 2. Silhouette Score
 Measures how close points are to their own cluster relative to points in neighboring clusters:
 
-![[_drafts/_attachments/image_1724068259876_0.png]]
+![[attachments/image_1724068259876_0.png]]
 
 - Coefficients range between $-1$ and $+1$:
   - $+1$: Point is compact within its cluster and well separated from others.
@@ -812,7 +812,7 @@ A flowchart-like structure using branching decision rules to predict outcomes or
 3. `min_samples_leaf`: The minimum number of samples each child node must contain after a split.
 
 #### Gini Impurity
-![[_drafts/_attachments/image_1724123766347_0.png]]
+![[attachments/image_1724123766347_0.png]]
 
 #### Advantages and Disadvantages of Decision Trees
 - **Advantages**:
