@@ -315,3 +315,40 @@ No person shall make or use or attempt to make or use a driver’s license, badg
 - No unsettled traffic violation 
 - Attended & passed the Road Safety Seminar 
 - No pending criminal cases
+
+# Law Enforcement, Ticketing, Adjudication and Relationship with other Agencies
+
+**Law Enforcement**  
+
+- Put order on the road and enforce land transportation laws, rules and regulations. 
+- To carry out effectively a rule of conduct or action prescribed by a controlling authority and formally  recognized as binding by the people in a given territory. 
+
+**Types of Enforcement**
+
+- Persuasive 
+- Preventive 
+- Punitive 
+
+**Ticketing System**
+
+- Temporary Operator’s Permit (TOP) - issued  by LTO deputized enforcers  for traffic  and administrative (non-moving violations) which serves as: 
+- Receipt for driver’s  license confiscated ;  
+- Notice and Summon; 
+- Temporary driver’s license  (for 72 hrs. only) 
+- Traffic Violation Receipt (TVR) - issued  by MMDA deputized enforcers  for traffic violations committed within Metro Manila (under Sec. 5F of R.A. No. 7924  dated April 15, 1995) 
+- Uniform Ordinance Violation Receipt (UOVR)   -   issued by Local Government Units (LGU’s) under the Single Ticketing System dated Jan. 26, 2012, MMDA Resolution No. 12-02 (Only in Metro Manila) 
+- Traffic Citation Ticket (TCT)  - issued  by the LGU under Sec. 5 of PD 1605 dated Nov. 21, 1978 
+
+**Note:** Non-confiscation of Driver’s License under Joint Memorandum Circular No. 1  Series  of 2008 dated  September 10,  2008, under Sec. 3.4A 
+
+**Relationship with other Agencies**
+
+**DOTr** - DOTr is the primary policy, planning, programming, coordinating, implementing, regulating and administrative entity of the executive branch of the government in the promotion, development, regulation of a dependable and coordinated network of transportation. 
+
+**LTFRB** - Certificate of Public Convenience (franchising of public utility motor vehicle) including enforcement of the Public Service Law (CA 146). 
+
+**PNP-HPG** - Enforcement of Republic Act 4136 
+
+**MMDA/LGUs** - Responsible for traffic direction and control within Metro Manila and its Localities 
+
+**DPWH** - Responsible for road engineering and infrastructure as well as construction, maintenance and repairs of roads including installation of traffic signs and signals and pavement markings.
