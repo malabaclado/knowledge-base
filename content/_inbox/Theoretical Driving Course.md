@@ -1,0 +1,317 @@
+# Land Transportation Office
+LTO = Land Transportation Office
+
+**History:** 
+- February 6, 1912 - **Legislative Act 2159** - Automobile Section 
+- 1926 - **Act Number 3045** - Automobile Division under BPW. 
+- January 1, 1933 - Act Number **3992** “Revised Motor Vehicle Law” 
+- June 2, 1945 - Reorganizing the division and its function (section chief, division chief, director) 
+- June 20, 1964 - **RA 4136** or the Land Transportation Traffic Code 
+- March 20,1985 - [Executive Order 1011](https://www.lawphil.net/executive/execord/eo1985/eo_1011_1985.html) – Land Transportation Commission (LTC) 
+- January 30, 1987 to Present - Land Transportation Office (LTO); Land Transportation Franchising and Regulatory Board (LTFRB). 
+
+**Mission:** Rationalize the land transportation services and facilities and to effectively implement the various transportation laws, rules and regulations. 
+
+**Vision:**  A front line government agency showcasing fast and efficient public service for a progressive land transport sector. 
+
+**Mandate:** 
+- Register roadworthy and emission-compliant motor vehicles; 
+- License quality drivers; and 
+- Put order on the road and enforcement of land transportation laws, rules and regulations.
+
+# Motor Vehicle Registration
+
+Under Republic Act No. 4136 or the Land Transportation and Traffic Code, here are the guidelines for the motor vehicle registration in the Philippines. 
+
+**SECTION 3. Definition of Terms** 
+
+- **Motor Vehicle** - any vehicle propelled by any power other than muscular power using the public highways, but excepting road rollers, trolley cars, street-sweepers, sprinklers, lawn mowers, bulldozers, graders, fork-lifts, amphibian trucks, and cranes if not used on public highways, vehicles which run only on rails or tracks, and tractors, trailers and traction engines of all kinds used exclusively for agricultural purposes 
+- **Passenger Automobile** - all pneumatic-tire vehicles of types similar to those usually known under the following terms: touring car, command car, speedster, sports car, roadster, jeep, cycle car (except motor wheel and similar small outfits which are classified with motorcycles), coupe, landaulet, closed car, limousine, cabriolet, and sedan 
+- **Articulated Vehicle** - any motor vehicle with a trailer having no front axle and so attached that part of the trailer rests upon motor vehicle and a substantial part of the weight of the trailer and of its load is borne by the motor vehicle. Such a trailer shall be called as “semi-trailer.” 
+- **Driver** - every and any licensed operator of a motor vehicle 
+- **Professional Driver** - every and any driver hired or paid for driving or operating a motor vehicle, whether for private use or for hire to the public. 
+- **Owner** - the actual legal owner of a motor vehicle, in whose name such vehicle is duly registered with the Land Transportation Commission. The “owner” of a government-owned motor vehicle is the head of the office or the chief of the Bureau to which the said motor vehicle belongs. 
+- **Dealer** - every person, association, partnership, or corporation making, manufacturing, constructing, assembling, remodeling, rebuilding, or setting up motor vehicles; and every such entity acting as agent for the sale of one or more makes, styles, or kinds of motor vehicles, dealing in motor vehicles, keeping the same in stock or selling same or handling with a view to trading same 
+- **Garage** - any building in which two or more motor vehicles, either with or without drivers, are kept ready for hire to the public, but shall not include street stands, public service stations, or other public places designated by proper authority as parking spaces for motor vehicles for hire while awaiting or soliciting business 
+- **Gross weight** - the measured weight of a motor vehicle plus the maximum allowable carrying capacity in merchandise, freight and/or passenger, as determined by the Commissioner of Land Transportation 
+- **Highways** - every public thoroughfare, public boulevard, driveway, avenue, park, alley and callejon, but shall not include roadway upon grounds owned by private persons, colleges, universities, or other similar institutions 
+- **Parking or Parked** - a motor vehicle is “parked” or “parking” if it has been brought to a stop on the shoulder or proper edge of a highway, and remains inactive in that place or close thereto for an appreciable period of time. A motor vehicle which properly stops merely to discharge a passenger or to take in a waiting passenger, or to load or unload a small quantity of freight with reasonable dispatch shall not be considered as “parked”, if the motor vehicle again moves away without delay 
+- **Tourist** - a foreigner who travels from place to place for pleasure or culture 
+
+**SECTION 5. Compulsory Registration of Motor Vehicles** - All motor vehicles and trailer of any type used or operated on or upon any highway of the Philippines must be registered with the Bureau of Land Transportation  for the current year in accordance with the provisions of RA 4136 (Amended by BP74) 
+
+**SECTION 6. Application and Payments for Registration** - Applications and payments for registration shall be made either personally or by registered mail, and the date of the cancellation of the postage stamps of envelopes containing money order or check shall be taken as the date of the application and/or payment for registration: Provided, That the application is properly prepared and the payment for registration is sufficient as required by law. 
+
+**SECTION 7. Registration Classification (Amended by BP74)** 
+
+(a) **Private** – Motor vehicles registered under this classification shall not be used for hire under any circumstance. 
+(b) **For Hire** – Motor vehicles registered under this classification are those covered by certificates of public convenience, or special permits issued by the Board of Transportation,  and shall be subject to the provisions of the Public Service Act and the rules and regulations issued thereunder, as well as the provisions of this Act. 
+(c) **Government** – Motor vehicles owned by the government of the Philippines or any of its political subdivisions shall be registered under this classification. 
+(d) **Diplomatic** – Motor vehicles owned by foreign governments or by their duly accredited diplomatic officers in the Philippines and used in the discharged of their official duties. 
+
+**SECTION 8. Schedule of Registration Fees** 
+
+Aged Private Vehicles - refers to private passenger cars registered under E.O. 43 series of 1986.  Pursuant to MC # EMA-MC-01348 dated 8/18/01 
+
+**Vehicle Categories** 
+- Light 
+- Medium 
+- Heavy 
+
+**REGISTRATION OF MOTOR VEHICLE** 
+
+Monthly schedule is based on the last digit of the plate number.  
+
+- 1 – January 
+- 2 – February 
+- 3 – March 
+- 4 – April 
+- 5 – May 
+- 6 – June 
+- 7 – July 
+- 8 – August 
+- 9 – September 
+- 0 – October 
+
+Weekly schedule is based on the second to the last digit of the plate number. 
+
+- 1, 2, 3 – 1st to the 7th working day of the month 
+- 4, 5, 6 – 8th to the 14th working day of the month 
+- 7, 8 – 15 to the 21st working day of the month 
+- 9, 0 – 22nd to the last working day of the month 
+
+**SECTION 9.  Permissible Weights and Dimensions of Vehicles in Highways Traffic** 
+
+**R.A No. 8794  - MOTOR VEHICLES USER’S CHARGE (MVUC) LAW** 
+
+An amount equivalent to 25% of the MVUC shall be imposed on trucks and trailers for loading beyond their prescribed gross vehicle weight: provided , that no axle load shall exceed 13,500 kgs.
+
+**SECTION 10: Special Permit** - Vehicles exceeding the permissible dimension without special permit are not allowed to be operated on public highways. 
+
+**SECTION 11. Additional Fees** - Any changes on Certificate of Registration or Driver’s License requires additional fees otherwise known as miscellaneous transaction. 
+
+**SECTION 12. Fee for the Original Registration for Part of Year** - Computation of registration fee for the first year of registration. 
+
+Registration fee is pro-rated for the year (eg. 1/2 if by 3rd quarter)
+
+**SECTION 13. Payment of Taxes upon Registration** - No proof of payment of taxes – No Registration. 
+
+This section states that tax must be paid for vehicle registration to be approved.
+
+**SECTION 14. Issuance of Certificates  of Registration** - Numbered certificate of registration (MV File No.) 
+
+**SECTION 15. Use and Authority of Certificates of Registration** - A photocopy or the original CR are required to be preserved and carried in the car by the owner or driver of a motor vehicle. 
+
+Must be in the vehicle at all times.
+Always bring a photocopy.
+
+**SECTION 16. Suspension of Registration Certificate** 
+
+**Registration of MV may be suspended if found:** 
+
+- Unsightly 
+- Unsafe
+- Overloaded 
+- Improperly marked or quipped 
+- Unfit to be operated  
+- Capable of causing excessive damage to the highways 
+- Not conforming to minimum standards and specifications 
+
+**SECTION 17. Number Plates, Preparation and Issuances** 
+
+- **MV Private** - all numbers and letters are green with white background for the old plates while black with white background for the new plates. Old plates have 3 letters and 3 numbers. New plates have 3 letters and 4 numbers. 
+- **MV For Hire**- all numbers and letters are black with yellow background. Rainbow plates are for tourist MV. 
+- **Trailer Plates**- all numbers and letters are green with white background for the old plates while black with white background for the new plates. 
+- **Trailer Plates For Hire**- all numbers and letters black with yellow background. 
+- **MV Government** - all numbers and letters are red with white background. 
+- **MV Diplomatic** – all numbers and letters are blue with white background and with four or five numbers.  
+- **MC/TC Private** - all numbers and letters are green with white background for the old plates while black with white background for new.  
+- **MC/TC Government** - all numbers and letters are red with white background. 
+- **TC For Hire** - all numbers and letters are black with yellow background. 
+
+**Validation Stickers and Plate Year Tags** 
+
+**Validation Stickers** –are stickers that are attached on the windshield. 
+**Plate Year Tags** – are stickers that are attached on the plates of vehicles indicating the year of registration. 
+
+**Regional Assignments of Letters in Plate Number Issuance** 
+
+Assignment and distribution of Motor Vehicle License Plates from July 1, 2016 onwards based on Memorandum Circular No. 2018-2143 (Annex I). The starting letter of the plate number indicates the region where the vehicle was first registered 
+
+- Region I – I  
+- Region II – B  
+- Region III – C  
+- Region IV-A – D 
+- Region IV-B – V 
+- Region V – E  
+- Region VI – F  
+- Region VII – G  
+- Region VIII – H  
+- Region IX – J  
+- Region X – K  
+- Region XI – L  
+- Region XII – M  
+- NCR – N  
+- CAR – Y  
+- CARAGA – Z  
+
+**PROTOCOL PLATES as per DOTr D.O 2015-013** 
+
+- 1 – President of the Republic of the Philippines 
+- 2 – Vice President of the Republic of the Philippines 
+- 3 – Senate President 
+- 4 – Speaker of the House Representative 
+- 5 – Chief Justice of the Supreme Court 
+- 6 – Cabinet Secretary 
+- 7 – Senator 
+- 8 – Congressman / Member – House of Representative 
+- 9 – Associate Justice of the Supreme Court 
+- 10 – Solicitor General, Presiding Justice and Other Justices of the Court Appeals 
+- 11 – Chairman of the Commission on Elections 
+- 12 – Cabinet Undersecretary 
+- 14 – Chief of Staff, AFP and Chief, PNP 
+- 16 – Regional Trial Court Judges (RTC)  
+- 17 – Metropolitan Trial Court (MeTC), Metropolitan Trial Court in the Cities (MTCC), Metropolitan Trial Court (MTC) and Sha’ra Court 
+
+**MV Plates Issuance** 
+
+The issuance of these Plates are at any LTO Registration Offices where the MV, TRL, MC & TC are first registered. 
+
+**SECTION 18. Use of Number Plates** 
+
+- At all times, number plates must be displayed in conspicuous places, one in front and one in the rear. 
+- The number plates must be kept clean and cared for, and firmly affixed to the motor vehicle in such a manner as will make it entirely visible and always legible. 
+
+**Exemption to MV Registration** 
+
+- road rollers, trolley cars, street-sweepers, sprinklers, lawn mowers, bulldozers, graders, fork-lifts, amphibian trucks, at cranes if not used on public highways, vehicles which run only on rails or tracks, and tractors, trailers and traction engines of all kinds used exclusively for agricultural purposes. 
+- Construction or agricultural equipment or machineries are not allowed in public road, hence, not subject for registration
+
+# Driver's Licensing System
+
+**SECTION 19. Duty to Have a License** 
+
+The license must be carried at all times when operating a motor vehicle and shall be shown and/or surrendered for cause and upon demand to any person with authority under this RA 4136 to confiscate the same. 
+
+**SECTION 20. License for Enlisted Men Operating Government Vehicle (Repealed by BP398)** 
+
+**SECTION 21. Operation of Motor Vehicle by Tourists** - Any tourist or transients desiring to operate a motor vehicle are be allowed to do so for a period of not more than 90 days. Provided, bona fide tourist and transients who are duly licensed in their respective countries. 
+
+After ninety (90) days, they are required to have a Philippine driver’s license. 
+
+**SECTION 22 and SECTION 23. Application for Driver’s License (refer to Supplemental IRR of RA 10930)**
+
+**Professional** - An authority embodied in a form prescribed by the LTO to a person to operate a private and public utility vehicle for a fee. Shall mean every and any driver hired or paid for driving or operating a motor vehicle, whether for private use or for hire to the public. 
+
+**Requirements:** 
+
+- At least eighteen (18) years of age 
+- With valid non-professional license 
+- No contagious disease 
+
+**Non-Professional** - An authority embodied in a form prescribed by the LTO to a person to operate a private motor vehicle. 
+
+**Requirements:** 
+- At least seventeen (17) years of age 
+- With Valid or Expired Student Permit (SP)
+
+**SECTION 23. Issuance of Driver’s License, Fees and Validity (amended by RA 10930)**
+
+- shall be entitled to a renewal of such license for ten (10) years – provided, however, that DL holder has no traffic violation prior to renewal. 
+- The LTO shall serve as the repository of all lawfully issued traffic violation. 
+- Establishment of stricter rules before the issuance of Driver's License. 
+
+**Demerit Point (Traffic Violation Points)** – an arithmetical value, specified by integer numbers, assigned to and accumulated by a driver-violator for every corresponding traffic violation committed as used in the Point System 
+
+**Categories of Violations and their corresponding demerit points** 
+
+1. **Grave violation** – 5 demerit points 
+2. **Less grave violation** – 3 demerit points 
+3. All other violations not otherwise enumerated as grave or less grave which shall be considered light – 1 demerit point 
+
+Drivers of public utility vehicles (PUV) shall be meted double the number of demerit points for every traffic violation committed while operating a For Hire motor vehicle.  
+
+Including the driver of a private motor vehicle operating as a PUV but without proper authority from the LTFRB 
+
+Accumulation period – during the validity of DL 
+
+**Driving Enhancement Program (DEP)** 
+
+- All holders of driver’s license for renewal shall be required to attend the DEP 
+- Holders of delinquent DL must attend the DEP and must pass the theoretical and practical examination 
+- DEP, theoretical and practical examination may be imposed to DL holders during intervention program 
+
+A driver who is not able to complete the intervention program within thirty (30) days from his last apprehension,  after a notice has been given, shall have his driver’s license suspended until he is able to attend the required course. 
+
+**Period of Prohibition from Non-Pro to PRO or additional DL Code** 
+
+- 1-2 demerit pts – 3 months prohibition 
+- 3-4 demerit pts – 6 months prohibition 
+- 5 or more demerit pts – 1 year prohibition 
+
+**SECTION 24. Use of driver’s license and identification card (amended by BP398)** - Every license issued under RA 4136, as amended, to any driver shall entitle the holder thereof, while the same is valid and effective, to operate motor vehicles described in such license 
+
+**SECTION 25. Driver’s Record**
+
+Any driver who changes his address shall, within fifteen days, are to notify the LTO in writing of his new address, name and address of his new employer, the number of the motor vehicle he is employed to operate, and such other information as the LTO may require. 
+
+**SECTION 26. Renewal of License (refer to Supplemental IRR of RA 10930)** 
+
+**SECTION 27. Authority to Suspend, Revoke and Reinstate Driver’s License (amended by BP398)**
+
+Without prejudice to the authority of the court in appropriate cases and except, the Director shall have exclusive power and authority to suspend or revoke for cause any driver's license 
+
+**SECTION 28. Driver’s Bond (amended by BP398)**
+
+The driver may be required to post a bond before reinstating a DL as a result of any damage incurred by the driver to serve as a surety. 
+
+**SECTION 29. Confiscation of Driver’s License (amended by BP398)**
+
+Only LTO deputized Traffic enforcers are allowed to confiscate driver’s license 
+
+**SECTION 30. Student-driver’s Permit (SP) (refer to Supplemental IRR of RA 10930)**
+
+**Requirements**: 
+
+- Sixteen (16) years old for Filipinos and Eighteen (18) years old for Foreigners 
+- Able to read and write (English, Filipino or any major dialect) 
+- Physically and mentally fit 
+- Mandatory 15 hours driving education (from LTO or accredited driving school) before taking the written examination 
+- Valid for a period of one (1) year – RA 4136 Section 30 
+- Expired SP for not more than one (1) year may be used only to apply for DL 
+- Must pass the theoretical examination with the passing rate of 80% (20/25) 
+- Renewable SP upon payment of renewal fee.  
+- No need for theoretical examination on plain renewal of SP 
+
+**Validity of Student Permit** 
+
+- **YEAR 1: Valid SP - 1st Year – Learn to Drive** – one month for NPDL 
+- **YEAR 2: Expired SP - 1st year of Expired SP** - Apply only for DL and No driving lesson 
+- **YEAR 3 or More: Delinquent SP After one year of expired SP** – must renew SP with written exam 
+
+**Expired SP** - may be renewed after the date of expiration upon payment of renewal fee and appropriate fines and/or penalty, if there is any. 
+
+**Delinquent SP** - may be renewed after passing the written examination upon payment of renewal fee and appropriate fines and/or penalty, if there is any. 
+
+**SECTION 31. Imitation and False Representation**
+
+No person shall make or use or attempt to make or use a driver’s license, badge, certificate of registration, number plate, tag or permit and imitation or similitude of those issued DL or SP 
+
+**SECTION 32. Exceeding Registered Capacity, Issuance of Conductor’s License, Validity and Fee**  
+
+- No person operating any motor vehicle are allowed more passengers or more freight or cargo on his vehicle than its registered carrying capacity. 
+- No person operating any motor vehicle allowed any passengers to ride on the cover or top of such vehicle. 
+- No driver is allowed to let any person ride on the running board, step board, or mudguard of his motor vehicle for any purpose while the vehicle is in motion. 
+
+**Conductor’s License**  - is an authority embodied in a form prescribed by the LTO to a person to assist the driver of a public utility vehicle to collect fares and/or to ensure the safety of the passengers and/or cargo while the said vehicle is in operation. 
+
+**Requirements:** 
+
+- Eighteen (18) year old and above 
+- Physically and mentally fit 
+- No contagious disease 
+- Able to read and write (English, Filipino etc.) 
+- Must pass the online examination (new & delinquent) 
+- No unsettled traffic violation 
+- Attended & passed the Road Safety Seminar 
+- No pending criminal cases
