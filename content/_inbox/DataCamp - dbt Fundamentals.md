@@ -28,4 +28,33 @@ Command to test dbt configurations and verify connectivity to data sources: `dbt
 Command to execute the data transformations: `dbt run`
 - Run whenever there is a model change or when the data process needs to be materialized.
 
+**What is a data model?**
+- defines a logical definition of a data set
+- how the data and its components relate to each other
+
+**What is a model in dbt?**
+- represents transformations performed in the dataset
+- written in SQL (newer versions can use Python)
+- usually a SELECT query
+
+**Creating a model**
+(Check slides)
+
+**Updating a workflow**
+(Check slides)
+
+
+`dbt_project.yml` - contains contents related to full project such as project anem/version and directory locations and global model materialization settings 
+
+`model_properties.yml` - settings that reference models
+
+`dbt docs` - generate documentation
+- should be run after `dbt run`
+- `dbt docs serve` serves browser
+
+dbt Jinja functions
+- ref
+- config
+- docs
+
 
