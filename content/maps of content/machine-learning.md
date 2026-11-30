@@ -2,7 +2,7 @@
 title: Machine Learning Models — Map of Content
 description: Atomic taxonomy of foundational machine learning algorithms and derivatives for data science.
 tags:
-  - moc
+  - moc[]()
   - machine-learning
   - data-science
 draft: false
