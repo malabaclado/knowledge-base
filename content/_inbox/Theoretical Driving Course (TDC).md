@@ -352,3 +352,7 @@ No person shall make or use or attempt to make or use a driver’s license, badg
 **MMDA/LGUs** - Responsible for traffic direction and control within Metro Manila and its Localities 
 
 **DPWH** - Responsible for road engineering and infrastructure as well as construction, maintenance and repairs of roads including installation of traffic signs and signals and pavement markings.
+
+
+
+
