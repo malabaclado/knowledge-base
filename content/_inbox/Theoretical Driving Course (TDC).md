@@ -356,7 +356,7 @@ No person shall make or use or attempt to make or use a driver’s license, badg
 
 
 
-# Rules on Overtaking
+# Q&A
 
 Q: Before overtaking, the driver must be sure that no other vehicle coming from the___________ is also trying to overtake.
 A: Rear
@@ -366,4 +366,7 @@ A: You can see in the rear-view mirror the overtaken car.
 
 Q: The driver of a vehicle shall not overtake or pass another vehicle proceeding in the same direction, when approaching the crest of a grade, not upon a curve in the highway, where the driver’s view along the highway is obstructed within a distance of _________ feet.
 A: 500
+
+Q: How many meters should Red Flag Lights be visible to other vehicles?
+A: 50 meters
 
