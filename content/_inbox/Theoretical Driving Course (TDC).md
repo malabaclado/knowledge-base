@@ -370,3 +370,5 @@ A: 500
 Q: How many meters should Red Flag Lights be visible to other vehicles?
 A: 50 meters
 
+Q: A motorcycle can have a custom-made top box but following these requirements.
+A: Not more than 2ftx2ftx2ft; does not obstuct the side mirrors; LTO-registered
