@@ -354,6 +354,33 @@ No person shall make or use or attempt to make or use a driver’s license, badg
 **DPWH** - Responsible for road engineering and infrastructure as well as construction, maintenance and repairs of roads including installation of traffic signs and signals and pavement markings.
 
 
+# Pre-driving checks
+Walk around check
+- Lamps
+- Mirrors
+- Tires
+- Underchassis (Suspension, Leaks of Engine Oil/ Transmission Fluid / Coolant)
+- Any wheel stopper (Wedge/Objects/Pets)
+
+Pre-start routine
+- Check accelerator, brake and clutch pedal
+- Adjust seat height
+- Check side view and rear view mirrors
+- Close and lock doors
+- Wear seatbelts
+
+Normal shifting lever: 1,2,3,4,5, R (Reverse)
+
+
+
+Shifting gear considerations
+1. Speed
+2. Engine RPM
+3. Capability of the vehicle
+4. Type of road = flat/uphill/downhill
+5. Weather condition
+6. Driving skill
+
 # Notes
 
 Change of brake fluid - 2 years
