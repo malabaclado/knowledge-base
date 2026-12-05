@@ -372,3 +372,12 @@ A: 50 meters
 
 Q: A motorcycle can have a custom-made top box but following these requirements.
 A: Not more than 2ftx2ftx2ft; does not obstuct the side mirrors; LTO-registered
+
+Q: In a scooter type motorcycle, what is the usual drivetrain?
+A: Belt
+
+Q: Using underbone motorcycle, where is the foot brake found?
+A: Right side
+
+Q: Where is the rear brake for scooters?
+A: Left hand brake
