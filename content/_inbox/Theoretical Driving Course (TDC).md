@@ -371,8 +371,6 @@ Pre-start routine
 
 Normal shifting lever: 1,2,3,4,5, R (Reverse)
 
-
-
 Shifting gear considerations
 1. Speed
 2. Engine RPM
@@ -390,6 +388,18 @@ Change oil
 - Regular: 3000 KM
 - Semi-synthetic: 6000 KM
 - Full synthetic: 10000 KM
+
+4136 Traffic Code
+10913 anti distracted
+10586 anti drunk
+8750 seatbelt
+8749 clean air
+
+Defensive Driving: Search, Identify, Predict, Execute
+- Proper use if brakes
+- Correct steering
+- Proper gear shifting
+- Safe reverse, maneuver and changing of lanes
 
 # Q&A
 
@@ -431,4 +441,10 @@ A: Bright red (Not just red)
 
 Q: 1,2,3,4,5 R is usually seen on a what transmission?
 A: Manual transmission
+
+Q: As we maneuver and change lanes, we must be aware of the car (blank) of us.
+A: front
+
+Q: (True or False) A quick look in the side mirror should allow you to immediately decide what your next driving action will be.
+A: True
 
