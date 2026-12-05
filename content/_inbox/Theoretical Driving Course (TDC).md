@@ -354,7 +354,15 @@ No person shall make or use or attempt to make or use a driver’s license, badg
 **DPWH** - Responsible for road engineering and infrastructure as well as construction, maintenance and repairs of roads including installation of traffic signs and signals and pavement markings.
 
 
+# Notes
 
+Change of brake fluid - 2 years
+Change of brake hose - 4 years
+Clean sprocket: 600 - 1000 KM
+Change oil
+- Regular: 3000 KM
+- Semi-synthetic: 6000 KM
+- Full synthetic: 10000 KM
 
 # Q&A
 
@@ -381,3 +389,19 @@ A: Right side
 
 Q: Where is the rear brake for scooters?
 A: Left hand brake
+
+Q: Clean the sprocket in every (blank).
+A: 600 - 1000 KM
+
+Q: In 225 / 50 R 17. 50 stands for?
+A: Ratio of height
+
+Q: P,R,N,D,2,L is usually seen on what transmission?
+A: Automatic transmission
+
+Q: What is the color of brake light?
+A: Bright red (Not just red)
+
+Q: 1,2,3,4,5 R is usually seen on a what transmission?
+A: Manual transmission
+
