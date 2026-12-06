@@ -401,6 +401,38 @@ Defensive Driving: Search, Identify, Predict, Execute
 - Proper gear shifting
 - Safe reverse, maneuver and changing of lanes
 
+**BLOW BAGETS** - 10 things to check before you drive
+- Battery
+	- Turn off all lights before getting off
+	- Control the corrosion
+- Lights
+	- Check brake and signal lights
+	- Always clean the lens
+	- Switch off cabin lights when engine is off
+	- Switch to low beam if you are within 200m from the next car in front of you
+- Oil
+	- Check leaks
+	- Check oil level
+	- Change oil at regular intervals
+- Water
+	- Check water level to prevent overheating
+	- Avoid overfilling the reservoir
+- Brakes
+	- Check leak in master cylinder and piston
+	- Check thickness of rotors and break pads
+	- Check fluid reservoir
+- Accessories
+	- Check all accessories are working and in good condition
+- Gas
+	- Check leaks
+	- Do not overfill fuel tanks
+- Electrical
+	- Avoid substandard wires, fuse and fuse holders
+	- Avoid pouring water on the dashboard when cleaning
+- Tires
+	- Check correct inflation
+- Self
+	- Keep yourself mentally and physically fit
 # Q&A
 
 Q: Before overtaking, the driver must be sure that no other vehicle coming from the___________ is also trying to overtake.
@@ -448,3 +480,5 @@ A: front
 Q: (True or False) A quick look in the side mirror should allow you to immediately decide what your next driving action will be.
 A: True
 
+Q: It is also important to check for (blank), fluids, steering oil, or gear oil to find out if they are in the right condition for safe travel.
+A: ball joint greasing
