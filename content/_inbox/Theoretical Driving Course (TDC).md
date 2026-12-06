@@ -449,6 +449,18 @@ Defensive Driving: Search, Identify, Predict, Execute
 - 4 inch safe zone for accessories
 - no eating
 - no texting 
+
+SMOG
+- Signal 
+- Mirror 
+- Over the shoulder (blind spot) 
+- Go
+
+
+Common Causes of Overheating
+
+![](https://i.imgur.com/0iMrDaQ.png)
+
 # Q&A
 
 Q: Before overtaking, the driver must be sure that no other vehicle coming from the___________ is also trying to overtake.
