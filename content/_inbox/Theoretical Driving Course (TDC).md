@@ -390,7 +390,7 @@ Change oil
 - Full synthetic: 10000 KM
 
 4136 Traffic Code
-10913 anti distracted
+10913 Anti Distracted Driving Act
 10586 anti drunk
 8750 seatbelt
 8749 clean air
@@ -433,6 +433,22 @@ Defensive Driving: Search, Identify, Predict, Execute
 	- Check correct inflation
 - Self
 	- Keep yourself mentally and physically fit
+
+**IM SAFE**
+- Illness
+- Medication
+- Stress
+- Alcohol
+- Fatigue
+- Eating
+
+**6-hour rule**
+- Take at least 15 mins break every 6 hours. Do not drive for more than 6 hours on the road.
+
+**10913 Anti Distracted Driving Act**
+- 4 inch safe zone for accessories
+- no eating
+- no texting 
 # Q&A
 
 Q: Before overtaking, the driver must be sure that no other vehicle coming from the___________ is also trying to overtake.
@@ -482,3 +498,6 @@ A: True
 
 Q: It is also important to check for (blank), fluids, steering oil, or gear oil to find out if they are in the right condition for safe travel.
 A: ball joint greasing
+
+Q: (True or False) The apprentice drivers are already belong to the category of professional drivers but are still training for a particular driving -related job.
+A: True
