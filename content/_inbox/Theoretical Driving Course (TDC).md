@@ -513,3 +513,13 @@ A: ball joint greasing
 
 Q: (True or False) The apprentice drivers are already belong to the category of professional drivers but are still training for a particular driving -related job.
 A: True
+
+Q: (True or False) In order to ride the school service smoothly and safely, train the student passengers that twenty minutes before the school service arrives they must be in the loading zone.
+A: False, only 10 mins
+
+Q: If this warning light is lit, there is a problem with the vehicle system.
+A: traction control
+
+Q: (True or False) If this warning light is lit, there is a problem with the vehicle system.
+A: False, you should stop driving.
+
