@@ -523,3 +523,11 @@ A: traction control
 Q: (True or False) If this warning light is lit, there is a problem with the vehicle system.
 A: False, you should stop driving.
 
+Q: If you were involved in a collision, what would you use to avoid being a hindrance to the flow of traffic?
+A: Early warning device
+
+Q: In case the side of your car collides, cling tightly to ____________, so you don’t hit or spit on the side of the vehicle.
+A: Steering Wheel
+
+Q: (True or False) Speeding up the vehicle can help to avoid incoming and colliding vehicles on your side or behind.
+A: True
