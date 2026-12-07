@@ -456,6 +456,35 @@ SMOG
 - Over the shoulder (blind spot) 
 - Go
 
+**ASK** = Passenger Satisfaction- Acronym in handling passengers
+Attitude
+Skill
+Knowledge
+
+# Duties and Responsibilities of a Driver
+●  First, a driver must diligently secure an appropriate driver’s license from the Land Transportation Office and must carry it at all times particularly when driving a motor vehicle.
+●  Second, he must know, follow and abide the land transportation laws, rules and regulations. Remember that ignorance of the law excuses no one.
+●  Third, he must be a defensive driver–a person who deliberately drives in ways that reduces the risk of accidents. If you remember, this is what we discussed in the previous module.
+●  Fourth, he must exercise due diligence as a good head of the family. Treat passengers like members of your family so you should be more careful when driving your car.
+●  Fifth, a driver must also assure that the vehicle he is driving is duly registered, roadworthy and emission compliant.
+●  Sixth, he must regularly conduct proper motor vehicle pre-trip inspection and correct defects or non-conformities in order to avoid accidents or delays.
+●  Seventh, he must ensure that the vehicle is kept clean, tidy and in good working condition at all times.
+●  Eighth, he must be taking appropriate measures to secure and safeguard the vehicle until it is returned to its designated location or garage.
+●  Ninth, a driver must know what to do and act in case of an accident or incident.
+●  Tenth, he must be literate, skillful, competent and eager to learn more to enhance his knowledge and capabilities.
+●  Eleventh, a driver must know his rights and privileges. Remember that having a driver’s license is only a privilege and not a right.
+●  Twelfth, he must always observe road safety, discipline and courtesy.
+●  Lastly, a driver must ensure that he is in a healthy condition and has no contagious disease that can affect the passengers.
+
+
+# Rights of a Driver when Apprehended
+●  First, the driver has the right to be informed of the full name of the apprehending officer. You may politely ask for this information.
+●  Second, the right to be informed on the traffic agency from which the apprehending officer works. The officer could be from MMDA, LTO, LTFRB, Highway Patrol Group or from the LGU.
+●  Third is the right to know if the apprehending officer is an officer for traffic direction and control or a deputized officer.
+●  Fourth is the right to be informed on the nature of the violation for which the driver is being apprehended. Politely ask the traffic officer for the violation details.
+●  Fifth is the right not to step down from the vehicle. This cannot be insisted upon by the apprehending officer.
+●  Sixth is the right to contest the apprehension at the appropriate office of the concerned traffic agency when not satisfied with the apprehension. This also applies for non-contact apprehensions.
+●  Lastly, the right to file the appropriate criminal, civil or administrative case in the event that there is abuse of authority or for any other irregularities which may be committed by the traffic officer.
 
 Common Causes of Overheating
 
