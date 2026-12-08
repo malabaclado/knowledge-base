@@ -490,6 +490,32 @@ Common Causes of Overheating
 
 ![](https://i.imgur.com/0iMrDaQ.png)
 
+
+# RA 8749 - Clean Air Act
+- Right to breathe clean air
+
+![](https://i.imgur.com/nMKF3Kw.png)
+
+
+Article 4 Sec 21 - Pollution from Motor Vehicles
+- DENR set emission standards
+- DOTr implement emission standards
+
+Article 4 Sec 22 - Regulation of Motor Vehicles and Engines
+- Certificate of Conformity (COC) issued by DTI
+- Certificate of Compliance to Emission Standard
+ 
+Section 46 - Violation of Standards
+- 1st offense - not more than 2000
+- 2nd offense - not more than 4000
+- 3rd offense - not more than 6000 + one year suspension
+
+# RA 8750 - Seat Belt Use Act
+
+# RA 11229 Child Safety in a Vehicle Act
+
+
+
 # Q&A
 
 Q: Before overtaking, the driver must be sure that no other vehicle coming from the___________ is also trying to overtake.
