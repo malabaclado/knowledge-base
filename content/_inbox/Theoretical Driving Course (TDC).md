@@ -513,7 +513,78 @@ Section 46 - Violation of Standards
 # RA 8750 - Seat Belt Use Act
 
 # RA 11229 Child Safety in a Vehicle Act
+- Children below 12 y.o. are not allowed on front passenger seat.
+- This was previously set to 6 y.o.
 
+# RA 8794 MVUC/Anti Overloading Act
+MVUC collection is part of annual vehicle registration
+MVUC is for:
+1. Road safety
+2. Prevent premature deterioration of  the road
+3. Prevent smoke belching
+
+Penalties for overloading
+- Amount = 25% of the MVUC applicable to the vehicle
+- 13500 kgs / 150% of max allowable Gross Vehicle Weight (GVW)
+
+Maximum allowable GVW (RA 8794)
+![](https://i.imgur.com/v9Mpn2n.png)
+![](https://i.imgur.com/kOf9RIo.png)
+![](https://i.imgur.com/vzt8XOK.png)
+![](https://i.imgur.com/WBLwB6w.png)
+![](https://i.imgur.com/6unH4Nk.png)
+![](https://i.imgur.com/eSW0IjM.png)
+
+
+
+
+# RA 10916 Speed Limiter Act
+- Required mandatory installation of speed limiter
+- NO speed limiter = No LTO registration / No LTFRB Franchise
+- Fines and Penalties
+	-  fine of 50000 without speed limiters
+	- 1st offense - 1 month suspension (3 mos for franchise)
+	- 2nd offense - 3 mos suspension (6 mos franchise)
+	- 3rd offense - revocation of license (suspension for 1 year for franchise)
+
+# RA 10054 - Motorcycle Helmet Act of 2009
+Section 3 - Mandatory helmets for all motorcycle riders (drivers and back riders)
+
+Type of Helmets
+1. Full Face
+2. Open Face (3/4)
+3. Half-head (Hard outer shell)
+
+Section 5 - Helmets should bear Philippine Standard **(PS)**, Bureau of Product Standards **(BPS)** or Import Commodity Clearance **(ICC)** marks
+
+![](https://i.imgur.com/7C76tVS.png)
+
+Penalties for Sellers of Substandard Helmets
+
+![](https://i.imgur.com/nS619ux.png)
+
+# RA 10586 - Anti-Drunk and Drugged Driving Act of *2013*
+
+*An act penalizing persons driving under the influence of alcohol, dangerous drugs, and similar substances, and for other purposes.*
+
+**Field Sobriety Test is conducted as follows:** 
+
+1. First is the **eye test**. It refers to the horizontal or lateral jerking of the driver’s eyes as he or she gazes sideways following a moving object such as a pen or the tip of a penlight held by the L.E.O. from a distance of about one foot away from the face of the driver. 
+2. Second is the **Walk-and-Turn Test** which requires the driver to walk heel-to-toe along a straight line for nine steps, turn at the end and return to the point of origin without any difficulty. 
+3. Lastly, the **One-Leg Stand Test** requires the driver to stand on either right or left leg with both arms on the side. The driver is instructed to keep the foot raised about six inches off the ground for thirty seconds. 
+
+If the driver has passed all three tests and is proven to be negative from the influence of alcohol or dangerous substances, the driver will only be sanctioned or penalized for the traffic offense for which he was pulled over, and thus not subject to penalties of Anti-Drunk and Drugged Driving Act.
+
+![](https://i.imgur.com/3pIZanB.jpeg)
+
+Conclusive proof of Driving Under the Influence of Alcohol
+![](https://i.imgur.com/M07tiA4.png)
+
+If more than BAC: Driver will be arrested and motor vehicle will be impounded.
+
+![](https://i.imgur.com/lz7s7mm.png)
+
+![](https://i.imgur.com/i4vdEQK.png)
 
 
 # Q&A
@@ -586,3 +657,9 @@ A: Steering Wheel
 
 Q: (True or False) Speeding up the vehicle can help to avoid incoming and colliding vehicles on your side or behind.
 A: True
+
+Q: Section in RA 8750 which prohibits the seating of an infant and child under 6 years of age in the front seat.
+A: Section 5
+
+Q: It does not only protect the chin and jaw but also provides strong protection to the head.
+A: Full Face Helmet
