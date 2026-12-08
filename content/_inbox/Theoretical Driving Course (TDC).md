@@ -586,6 +586,27 @@ If more than BAC: Driver will be arrested and motor vehicle will be impounded.
 
 ![](https://i.imgur.com/i4vdEQK.png)
 
+# RA 11229 - Child Safety in Motor Vehicle Act
+
+*This law provides special protection of child passengers while being transported in a motor vehicle. The state recognizes the right of children to assistance, including proper care, and special protection from all forms of neglect, abuse and other conditions prejudicial to their development, including exposure to safety risks while aboard motor vehicles.*
+
+Child - any person below 12 yo
+Adult - any person above 18 yo
+Child Restraint System - a DTI-approved device required 
+
+Section 4: All children (below 12) must seat in rear and to be secured with a CRS
+If > 150 cm / 5'9
+
+Exemption:
+- If child has medical/psychiatric condition.
+- If the child is more than 150 CM or 5'9, they may be allowed to sit in front provided they be secured with seatbelt
+![](https://i.imgur.com/VO64SA2.png)
+
+Section 7: Prohibits substandard or expired Child Restraint System
+
+![](https://i.imgur.com/UlnXCRo.png)
+
+# RA 10666 - Children’s Safety on Motorcycles Act of 2015
 
 # Q&A
 
