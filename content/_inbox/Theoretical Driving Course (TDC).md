@@ -595,11 +595,11 @@ Adult - any person above 18 yo
 Child Restraint System - a DTI-approved device required 
 
 Section 4: All children (below 12) must seat in rear and to be secured with a CRS
-If > 150 cm / 5'9
+If > 150 cm / 59 in / 4'11"
 
 Exemption:
 - If child has medical/psychiatric condition.
-- If the child is more than 150 CM or 5'9, they may be allowed to sit in front provided they be secured with seatbelt
+- If the child is more than 150 cm / 59 in / 4'11", they may be allowed to sit in front provided they be secured with seatbelt
 ![](https://i.imgur.com/VO64SA2.png)
 
 Section 7: Prohibits substandard or expired Child Restraint System
@@ -607,6 +607,33 @@ Section 7: Prohibits substandard or expired Child Restraint System
 ![](https://i.imgur.com/UlnXCRo.png)
 
 # RA 10666 - Children’s Safety on Motorcycles Act of 2015
+
+*to defend the right of children to be safe from all forms of neglect and abuse that will put them at risk, including riding in a vehicle. The state shall pursue a more proactive and preventive approach to secure safety of children by regulating the operation of motorcycles along roads and highways.*
+
+![](https://i.imgur.com/2EHOWDJ.jpeg)
+
+Section 4: Prohibition
+
+![](https://i.imgur.com/3DCfGHn.png)
+
+![](https://i.imgur.com/uLbwcJ8.png)
+
+![](https://i.imgur.com/HcDU0mH.png)
+
+
+# RA 10913 - Anti-Distracted Driving Act
+
+*All motorists are prohibited from using any communication device while the vehicle is in motion or temporarily stopped at a red light or intersection*
+
+Exemptions:
+- Taking emergency calls to authorities
+- Use of phones as navigation device as long as it is mounted on the dashboard.
+
+![](https://i.imgur.com/6IQdX00.png)
+
+![](https://i.imgur.com/2Mzed8v.png)
+
+
 
 # Q&A
 
@@ -684,3 +711,6 @@ A: Section 5
 
 Q: It does not only protect the chin and jaw but also provides strong protection to the head.
 A: Full Face Helmet
+
+Q: (True or False) A child restraint system is considered expired if it is more than five years old or has been involved in a serious car accident.
+A: False
