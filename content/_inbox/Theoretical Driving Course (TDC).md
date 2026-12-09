@@ -633,7 +633,55 @@ Exemptions:
 
 ![](https://i.imgur.com/2Mzed8v.png)
 
+# RA 11235 Motorcycle Crime Prevention Act
+*an act preventing and penalizing the use of motorcycles in the commission of crimes by requiring bigger, readable and color-coded number plates and identification marks, and for other purposes.*
 
+Section 4: Registration
+
+![](https://i.imgur.com/5sLZCCu.png)
+
+Section 5 - Readable Number Plate
+
+Section 7
+
+Section 9 - Use of motorcycle in the commission of the crime
+- reclusion temporal to reclusion perpetual
+
+Section 10 - Impoundment and Forfeiture of a Motorcycle
+- forfeited in favor of the govt
+
+Section 11: Loss of number plate
+- Report to LTO or PNP
+- fine 20K to 50K
+
+Section 12: Concealing of number plate is punishable
+
+Section 13: Use of stolen number plate
+- punishable by prison mayor
+- fine can range from 15K to 100K
+
+# Joint Administrative Order No. 2014-01 dated June 2, 2014
+
+**Revised Schedule of Fines and Penalties For Violations of Laws, Rules, and Regulations Governing Land Transportation**
+
+- DOTr has power to 
+
+## Licensing
+
+![](https://i.imgur.com/S4BT8b4.png)
+
+![](https://i.imgur.com/YXFW8Bb.png)
+
+![](https://i.imgur.com/1T7scDZ.png)
+
+![](https://i.imgur.com/3O4UKtV.png)
+
+![](https://i.imgur.com/eEYhzEX.png)
+
+![](https://i.imgur.com/I2gdqvP.png)
+
+
+## Registration, Renewal and Operation
 
 # Q&A
 
@@ -714,3 +762,9 @@ A: Full Face Helmet
 
 Q: (True or False) A child restraint system is considered expired if it is more than five years old or has been involved in a serious car accident.
 A: False
+
+Q: Fine for Commissioning of a crime in the course of apprehension and upon conviction by a regular court of competent jurisdiction.
+A: Php 10,000.00 Disqualified to have a license for 5 yrs
+
+Q: The fine for Driving a motor vehicle used in the commission of a crime.
+A: PHP 10,000.00 Perpetually disqualified to have a license
