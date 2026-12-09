@@ -660,6 +660,45 @@ Section 13: Use of stolen number plate
 - punishable by prison mayor
 - fine can range from 15K to 100K
 
+# RA 7192 - Women in Development and Nation Building Act
+
+*an act promoting the integration of women as full and equal partners of men in development and nation building, and for other purposes*
+
+RA 9710 - Magna Carta of Women
+EO No 227 - New Family Code of the Philippines
+RA 7192 Women in Development and Nation Building Act
+
+The following laws are also focused on gender and development: 
+
+**Republic Act No. 6725** - an act **strengthening the prohibition on discrimination against women** with respect to terms and conditions of employment. 
+
+**Republic Act No. 7322** - an act **increasing maternity benefits** in favor of women workers in the private sectors. 
+
+**Republic Act No. 7655** - an act **increasing the minimum wage of house helpers**. 
+
+**Republic Act No. 7877** - an act **declaring sexual harassment unlawful** in the employment, education or training environment, and for other purposes, 
+
+**Republic Act No. 6949** - an act to **declare March eight of every year as a working special holiday** to be known as National Women’s Day; and 
+
+**Republic Act No. 9262** - an act **defining violence against women and their children**, providing for protective measures for victims, prescribing penalties therefore, and for other purposes.
+
+The following government offices take part in spearheading programs on gender and development. 
+
+The **Philippine Commission on Women** or **PCW** formerly known as the National Commission on the Role of Filipino Women or NCRFW mandated to work towards the full integration of women for social, economic, political, and cultural development at national, regional, and international levels on a basis of equality with men. 
+
+The **Civil Service Commission** issued a CSC Memo Circular which encourages all government offices to observe the use of non-sexist or gender sensitive language in all its official documents, communications, and issuances. 
+
+The **Bureau of Women and Young Workers** of DOLE or Department of Labor and Employment also participated by declaring March as the National Women’s Month.
+
+
+---
+
+Executive Order No. 348 = The Philippine Development Plan for Women 
+Executive Order No. 273 = Philippine Plan for Gender-Responsive Development 
+- mandated the implementation of gender and development in accordance with constitutionally guaranteed human rights. 
+
+Republic Act No. 11313 Section 7 = gender-based sexual harassment in public utility vehicles o PUV
+- the license of a driver and the operator’s Certificate of Convenience or CPC may be suspended or revoked by the LTO and the LTFRB if gender-based sexual harassment is committed during the operation of the public utility vehicle.
 # Joint Administrative Order No. 2014-01 dated June 2, 2014
 
 **Revised Schedule of Fines and Penalties For Violations of Laws, Rules, and Regulations Governing Land Transportation**
@@ -682,6 +721,8 @@ Section 13: Use of stolen number plate
 
 
 ## Registration, Renewal and Operation
+
+
 
 # Q&A
 
