@@ -809,3 +809,10 @@ A: Php 10,000.00 Disqualified to have a license for 5 yrs
 
 Q: The fine for Driving a motor vehicle used in the commission of a crime.
 A: PHP 10,000.00 Perpetually disqualified to have a license
+
+Q: An Act declaring Sexual Harassment Unlawful in the Employment, Education or Training Environment, and for other purposes
+A:  RA No. 7877
+
+Q: It is comprehensive women's human rights law that seeks to eliminate discrimination against women by recognizing, protecting, fulfilling and promoting the rights of Filipino women, especially those in marginalized sector.
+A: Women in Development and Nation Building Act
+
