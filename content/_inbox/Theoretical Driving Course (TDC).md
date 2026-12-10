@@ -204,7 +204,6 @@ After ninety (90) days, they are required to have a Philippine driver’s licens
 **Professional** - An authority embodied in a form prescribed by the LTO to a person to operate a private and public utility vehicle for a fee. Shall mean every and any driver hired or paid for driving or operating a motor vehicle, whether for private use or for hire to the public. 
 
 **Requirements:** 
-
 - At least eighteen (18) years of age 
 - With valid non-professional license 
 - No contagious disease 
