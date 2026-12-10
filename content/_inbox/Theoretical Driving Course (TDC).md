@@ -248,7 +248,7 @@ A driver who is not able to complete the intervention program within thirty (30)
 - 3-4 demerit pts – 6 months prohibition 
 - 5 or more demerit pts – 1 year prohibition 
 
-**SECTION 24. Use of driver’s license and identification card (amended by BP398)** - Every license issued under RA 4136, as amended, to any driver shall entitle the holder thereof, while the same is valid and effective, to operate motor vehicles described in such license 
+**SECTION 24. Use of driver’s license and identification card (amended by BP398)** - Every license issued under RA 4136, as amended, to any driver shall entitle the holder thereof, while the same is valid and effective, to operate motor vehicles described in such lice.nse
 
 **SECTION 25. Driver’s Record**
 
@@ -271,7 +271,6 @@ Only LTO deputized Traffic enforcers are allowed to confiscate driver’s licens
 **SECTION 30. Student-driver’s Permit (SP) (refer to Supplemental IRR of RA 10930)**
 
 **Requirements**: 
-
 - Sixteen (16) years old for Filipinos and Eighteen (18) years old for Foreigners 
 - Able to read and write (English, Filipino or any major dialect) 
 - Physically and mentally fit 
